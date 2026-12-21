@@ -54,12 +54,12 @@ I'm currently expanding into full-stack web development while keeping my core .N
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [**taxi-app**](https://github.com/Red-Line-Five/taxi-app) | Taxi office management web app with booking & driver tracking | Next.js · Supabase · TypeScript |
+| [**taxi-app**](https://github.com/Red-Line-Five/taxi-app) | Taxi office web app: trips, nearest-driver search, live driver map and commission reports | Next.js · Supabase · TypeScript |
+| [**mail-to-oracle**](https://github.com/Red-Line-Five/mail-to-oracle) | Windows app that runs 24/7, reads mailboxes and saves messages into Oracle | C# · WinForms · Oracle |
 | [**InstaJsonToExcelConverter**](https://github.com/Red-Line-Five/InstaJsonToExcelConverter) | Converts Instagram JSON exports into structured Excel files | C# · WinForms |
-| [**pdf-to-excel-csharp**](https://github.com/Red-Line-Five/pdf-to-excel-csharp) | High-accuracy PDF to Excel desktop converter | C# · .NET |
+| [**pdf-to-excel-csharp**](https://github.com/Red-Line-Five/pdf-to-excel-csharp) | Reads electrical drawings in PDF and exports a breaker summary to Excel | C# · .NET |
 | [**EmailSenderApp**](https://github.com/Red-Line-Five/EmailSenderApp) | Bulk email sender with CV attachment support via MimeKit & MailKit | C# · WinForms |
 | [**NewsApp**](https://github.com/Red-Line-Five/NewsApp) | React Native news app powered by GNews API | React Native · TypeScript | 
-| [**bakery pos**](https://github.com/Red-Line-Five/bakery-pos) | Bakery POS system for managing sales, orders, receipts, and daily operations with real-time tracking | HTML · CSS · JavaScript |
 | [**Portal Visibility**](https://github.com/Red-Line-Five/PortalVisibility) | C#/.NET backend API implementing content visibility rules for a Shareholders Portal, including unit tests and clean architecture.| C#/.NET |
 
 ---
@@ -74,8 +74,10 @@ I'm currently expanding into full-stack web development while keeping my core .N
 
 ---
 
-## 📬 Let's Connect
+## 📬 Need custom software?
+
+I build desktop apps, database systems and web apps for businesses. Tell me what you need and I'll tell you how I would build it.
 
 I'm open to **remote freelance projects**, **full-time remote opportunities**, and **collaborations**.
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/charbel-feghaly-916473103) or explore my work here on GitHub.
+Message me on [LinkedIn](https://www.linkedin.com/in/charbel-feghaly-dev) or explore my work here on GitHub.
